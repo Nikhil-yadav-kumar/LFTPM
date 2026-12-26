@@ -1,0 +1,74 @@
+# =============================================================================
+# LFTPM - Root .gitignore
+# =============================================================================
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!*.env.example
+deployment/env/*.env
+!deployment/env/*.env.example
+*firebase-adminsdk*.json
+*service-account*.json
+*.pem
+*.key
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+venv/
+.venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Testing (Vitest / Playwright)
+coverage/
+playwright-report/
+test-results/
+playwright/.cache/
+
+# Docker & local volumes
+pgdata/
+redisdata/
+
+# IDEs & editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+logs/
+*.log
+tmp/
+temp/
